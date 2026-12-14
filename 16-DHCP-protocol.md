@@ -12,7 +12,7 @@ DHCP is an application-layer protocol that automatically provides IP addresses, 
 3. Why Do We Need DHCP?
 DHCP is used because:
 1. It automatically assigns IP addresses.
-2. It reduces manual configuration.
+2. It reduces manual configur  ation.
 3. It prevents IP address conflicts.
 4. It makes network management easier.
 5. It saves time for network administrators.
@@ -138,3 +138,4 @@ Remember for exams:
 - Server Port = 67.
 - Client Port = 68.
 - DORA = Discover, Offer, Request, Acknowledgement.
+end
